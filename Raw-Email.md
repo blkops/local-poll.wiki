@@ -1,7 +1,7 @@
 From Sabrina:
 
 > ## What
-> "Fix Baltimore (name could change)": create manifesto that our community "hub" leaders can use to address specific areas (Hubs: Health/Wellness, Housing/Neighborhood, Economics & Policing) that need to be fixed w/ a call to action plan.
+> **"Fix Baltimore (name could change)"** create manifesto that our community "hub" leaders can use to address specific areas (Hubs: Health/Wellness, Housing/Neighborhood, Economics & Policing) that need to be fixed w/ a call to action plan.
 > * **Big picture**: use this manifesto in 2016 elections/gain interest from local politicians
 > * **Bigger picture**: use "Fix Baltimore" as a template to use in other cities/communities
 
